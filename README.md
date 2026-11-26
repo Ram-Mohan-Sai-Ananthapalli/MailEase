@@ -4,7 +4,7 @@
 
 ## 🚀 Live Demo
 
-[Add Your Render Deployment Link Here]https://mail-ease.vercel.app/#about)
+[Add Your verbal Deployment Link Here]https://mail-ease.vercel.app/#about)
 
 ## ✨ Features
 
